@@ -4,8 +4,18 @@ The PostGIS database for this project is in our 'blacksburg' db at database.code
 parks
 -----
 * **id** _integer_ NOT NULL, -- The internal ID of the park, as listed on the spreadsheet.
-* **osmid** _integer_, -- The OpenStreetMap ID used to identify the park in OSM (and associate data from OSM)
-* **osmtype** _character varying(10)_, -- The OpenStreetMap type to use with osmid in order to get information about the park from OSM.
+* **osm_info** _json_, -- JSON representation of the OpenStreetMap ID(s) and associate type used to identify the parks in OSM (and associate data from OSM). Example: 
+```json
+{
+	"osm_info": [{
+		"id": 123456,
+		"type": "Way"
+	}, {
+		"id": 654321,
+		"type": "Relation"
+	}]
+}
+```
 * **park_name** _text_, -- The official or most used name of the park.
 * **alternate_names** _json_, -- A JSON representation (array) of alternative or other commonly used names for the park. For example, Blacksburg Municipal Park is sometimes referred to as Caboose Park. Example: 
 ```json
