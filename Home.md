@@ -1,5 +1,13 @@
 # Database Schema
-The PostGIS database for this project is in our 'blacksburg' db at database.codefornrv.org in the 'parks' schema. The following are the tables and brief description of the columns, though it is also self-documenting through in-database comments.
+The PostGIS database for this project can be accessed directly with the following connection info: 
+
+* Host: database.codefornrv.org
+* Database: blacksburg
+* Schema: parks
+* User: blacksburg_read
+* Password: nrv
+
+The following are the tables and brief description of the columns, though it is also self-documenting through in-database comments.
 
 parks
 -----
